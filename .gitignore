@@ -1,0 +1,21 @@
+# Block all dynamically compiled outputs
+outputs/*.docx
+outputs/*.pptx
+outputs/*.pdf
+
+# Block dynamically generated test data
+data/*.docx
+
+# Block OS temporary files
+.DS_Store
+
+# Block python cache & logs
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+
+# Block IDE configurations
+.vscode/
+.idea/
+*.code-workspace
